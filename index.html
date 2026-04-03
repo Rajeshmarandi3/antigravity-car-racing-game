@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neon Racer - A premium HTML5 canvas endless runner car racing game">
+    <title>Neon Racer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">Score: <span id="score-display">0</span></div>
+        
+        <canvas id="gameCanvas" width="400" height="700"></canvas>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay">
+            <h1>Neon Racer</h1>
+            <p>Use Arrow Keys or WASD to steer.<br>Avoid traffic and survive!</p>
+            <button id="start-btn">Start Engine</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay hidden">
+            <h1>CRASHED</h1>
+            <p>Your Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
